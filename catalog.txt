@@ -1,0 +1,7 @@
+Effective Java:Joshua Bloch:9780134685991:4
+Clean Code:Robert Martin:9780132350884:5
+Head First Java:Kathy Sierra:9780596009205:3
+Java: The Complete Reference:Herbert Schildt:9781260440232:2
+Thinking in Java:Bruce Eckel:9780131872486:4
+Core Java Volume I:Cay S. Horstmann:9780135166307:6
+Java Concurrency in Practice:Brian Goetz:9780321349606:3
